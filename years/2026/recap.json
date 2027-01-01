@@ -1,0 +1,1464 @@
+{
+ "v": 1,
+ "title": "PakGameDev 2026 recap",
+ "description": "The first Pakistani Steam event, the first Pakistan Game Awards, 33 Steam releases and a game with 100,000 wishlists: 2026 in Pakistani game dev.",
+ "notes": "",
+ "links": [
+  {
+   "label": "Join the Discord",
+   "url": "https://pakgamedev.com/discord"
+  },
+  {
+   "label": "r/PakGameDev",
+   "url": "https://www.reddit.com/r/PakGameDev/"
+  },
+  {
+   "label": "Pakistani games on Steam",
+   "url": "https://store.steampowered.com/curator/45168409-Pakistani-Games/"
+  }
+ ],
+ "size": "1080x1350",
+ "year": 2026,
+ "parts": {
+  "org": "What PakGameDev did",
+  "community": "What Pakistani developers did"
+ },
+ "games": [
+  {
+   "id": "bladefall",
+   "title": "Bladefall",
+   "studio": "Midnight Ghoul Games",
+   "url": "https://store.steampowered.com/app/3066110/",
+   "art": "bladefall.jpg",
+   "wall": true
+  },
+  {
+   "id": "pestilence",
+   "title": "Pestilence",
+   "studio": "Kooky Studios",
+   "url": "https://store.steampowered.com/app/3525940/",
+   "art": "pestilence.jpg",
+   "wall": true
+  },
+  {
+   "id": "red-glare",
+   "title": "Red Glare The Reckoning",
+   "studio": "BT Studios",
+   "url": "https://store.steampowered.com/app/4935230/",
+   "art": "red-glare.jpg",
+   "wall": true
+  },
+  {
+   "id": "the-last-delivery-man-on-earth",
+   "title": "The Last Delivery Man On Earth",
+   "studio": "Rebind",
+   "url": "https://store.steampowered.com/app/3736240/",
+   "art": "the-last-delivery-man-on-earth.jpg",
+   "wall": true
+  },
+  {
+   "id": "this-game-is-simple",
+   "title": "This Game is Simple",
+   "studio": "TalkingMicrowaveGames",
+   "url": "https://store.steampowered.com/app/4330090/",
+   "art": "this-game-is-simple.jpg",
+   "wall": true
+  },
+  {
+   "id": "from-devils-womb",
+   "title": "From Devil's Womb",
+   "studio": "ZeroZeroThirteen",
+   "url": "https://store.steampowered.com/app/4282810/",
+   "art": "from-devils-womb.jpg",
+   "wall": true
+  },
+  {
+   "id": "dear-mushtaq",
+   "title": "Dear Mushtaq",
+   "studio": "Liadehair",
+   "url": "https://liadehair.itch.io/dearmushtaq",
+   "art": "dear-mushtaq.jpg",
+   "wall": true
+  },
+  {
+   "id": "hemobloom",
+   "title": "Hemobloom",
+   "studio": "TheMa dArtist",
+   "url": "https://store.steampowered.com/app/2435000/",
+   "art": "hemobloom.jpg",
+   "wall": true
+  },
+  {
+   "id": "hollowforge",
+   "title": "Hollowforge",
+   "studio": "Imaad Ahmad",
+   "url": "https://store.steampowered.com/app/3281810/",
+   "art": "hollowforge.jpg",
+   "wall": true
+  },
+  {
+   "id": "her-revenge",
+   "title": "Her Revenge",
+   "studio": "sibghatGAMES, Sajjad Chandio",
+   "url": "https://store.steampowered.com/app/4952170/",
+   "art": "her-revenge.jpg",
+   "wall": true
+  },
+  {
+   "id": "corebreaker-desktop-swarm",
+   "title": "CoreBreaker: Desktop Swarm",
+   "studio": "Furistic",
+   "url": "https://store.steampowered.com/app/4600920/",
+   "art": "corebreaker-desktop-swarm.jpg",
+   "wall": true
+  },
+  {
+   "id": "retro-dodge-rumble",
+   "title": "Retro Dodge Rumble",
+   "studio": "Mo Shayan",
+   "url": "https://mo-shayan.itch.io/retro-dodge-rumble",
+   "art": "retro-dodge-rumble.jpg",
+   "wall": true
+  },
+  {
+   "id": "too-many-balls",
+   "title": "Too Many Balls",
+   "studio": "HeartBerry Studio",
+   "url": "https://store.steampowered.com/app/4627590/",
+   "art": "too-many-balls.jpg",
+   "wall": true
+  },
+  {
+   "id": "one-face-at-a-time",
+   "title": "One Face at a Time",
+   "studio": "G2Play Studios",
+   "url": "https://g2playstudios.itch.io/one-face-at-a-time",
+   "art": "one-face-at-a-time.jpg",
+   "wall": true
+  },
+  {
+   "id": "dust-stars",
+   "title": "Dust & Stars",
+   "studio": "nyx0131",
+   "url": "https://nyx0131.itch.io/dustandstars",
+   "art": "dust-stars.jpg",
+   "wall": true
+  },
+  {
+   "id": "abyss-occult",
+   "title": "Abyss Occult",
+   "studio": "Krevon Studios",
+   "url": "https://store.steampowered.com/app/3333410/",
+   "art": "abyss-occult.jpg",
+   "wall": true
+  },
+  {
+   "id": "ramen-haven",
+   "title": "Ramen Haven",
+   "studio": "Lambda GameWorks",
+   "url": "https://store.steampowered.com/app/5101750/",
+   "art": "ramen-haven.jpg",
+   "wall": true
+  },
+  {
+   "id": "bolt-action",
+   "title": "Bolt Action",
+   "studio": "Frag Games",
+   "url": "https://store.steampowered.com/app/3856030/",
+   "art": "bolt-action.jpg",
+   "wall": true
+  },
+  {
+   "id": "ashfield-hollow",
+   "title": "Ashfield Hollow",
+   "studio": "BitQuest Studio",
+   "url": "https://store.steampowered.com/app/3815560/",
+   "art": "ashfield-hollow.jpg",
+   "wall": true
+  },
+  {
+   "id": "did-you-see-that",
+   "title": "Did You See That?",
+   "studio": "Ashen Studios, IURAS Studios",
+   "url": "https://store.steampowered.com/app/4830110/",
+   "art": "did-you-see-that.jpg",
+   "wall": true
+  },
+  {
+   "id": "heirs-of-the-moon",
+   "title": "Heirs of the Moon",
+   "studio": "Redwater Games",
+   "url": "https://store.steampowered.com/app/4698410/",
+   "art": "heirs-of-the-moon.jpg",
+   "wall": true
+  },
+  {
+   "id": "no-wings-required",
+   "title": "No Wings Required",
+   "studio": "Zuko Studios",
+   "url": "https://store.steampowered.com/app/3876490/",
+   "art": "no-wings-required.jpg",
+   "wall": true
+  },
+  {
+   "id": "safa",
+   "title": "SAFA",
+   "studio": "A Happy Lotus",
+   "url": "https://store.steampowered.com/app/3476640/",
+   "art": "safa.jpg",
+   "wall": true
+  },
+  {
+   "id": "threads-of-new-york-9-11",
+   "title": "Threads of New York 9/11",
+   "studio": "Indus Arc Interactive",
+   "url": "https://store.steampowered.com/app/3550370/",
+   "art": "threads-of-new-york-9-11.jpg",
+   "wall": true
+  },
+  {
+   "id": "alien-market-simulator",
+   "title": "Alien Market Simulator",
+   "studio": "Silly Sloth Studios, Kheddo Entertainment",
+   "url": "https://store.steampowered.com/app/3215290/",
+   "art": "alien-market-simulator.jpg",
+   "wall": true
+  },
+  {
+   "id": "barely-a-driver",
+   "title": "Barely a Driver",
+   "studio": "Silver Demon Studios",
+   "url": "https://store.steampowered.com/app/3668290/",
+   "art": "barely-a-driver.jpg",
+   "wall": true
+  },
+  {
+   "id": "bloodsmith",
+   "title": "Bloodsmith",
+   "studio": "ACEDIA",
+   "url": "https://store.steampowered.com/app/3113350/",
+   "art": "bloodsmith.jpg",
+   "wall": true
+  },
+  {
+   "id": "chess-run",
+   "title": "Chess Run",
+   "studio": "MoonlightDemon",
+   "url": "https://store.steampowered.com/app/3807630/",
+   "art": "chess-run.jpg",
+   "wall": true
+  },
+  {
+   "id": "dead-no-head",
+   "title": "Dead No-Head",
+   "studio": "BT Studios",
+   "url": "https://store.steampowered.com/app/1785320/",
+   "art": "dead-no-head.jpg",
+   "wall": true
+  },
+  {
+   "id": "deadly-traps",
+   "title": "Deadly Traps",
+   "studio": "BT Studios",
+   "url": "https://store.steampowered.com/app/690080/",
+   "art": "deadly-traps.jpg",
+   "wall": true
+  },
+  {
+   "id": "dealmaster",
+   "title": "Dealmaster",
+   "studio": "Maheer Saimoon Ali",
+   "url": "https://store.steampowered.com/app/4010680/",
+   "art": "dealmaster.jpg",
+   "wall": true
+  },
+  {
+   "id": "deceased",
+   "title": "Deceased",
+   "studio": "BT Studios",
+   "url": "https://store.steampowered.com/app/1474990/",
+   "art": "deceased.jpg",
+   "wall": true
+  },
+  {
+   "id": "driving-test-simulator",
+   "title": "Driving Test Simulator",
+   "studio": "aitchGames",
+   "url": "https://store.steampowered.com/app/4034490/",
+   "art": "driving-test-simulator.jpg",
+   "wall": true
+  },
+  {
+   "id": "duoshift",
+   "title": "Duoshift",
+   "studio": "Bold Aesthetic Creative",
+   "url": "https://store.steampowered.com/app/3515450/",
+   "art": "duoshift.jpg",
+   "wall": true
+  },
+  {
+   "id": "evil-officer",
+   "title": "Evil Officer",
+   "studio": "aitchGames",
+   "url": "https://store.steampowered.com/app/2461600/",
+   "art": "evil-officer.jpg",
+   "wall": true
+  },
+  {
+   "id": "fallen",
+   "title": "Fallen",
+   "studio": "BT Studios",
+   "url": "https://store.steampowered.com/app/570890/",
+   "art": "fallen.jpg",
+   "wall": true
+  },
+  {
+   "id": "fit-happens-a-clothing-shop-simulator",
+   "title": "Fit Happens: A Clothing Shop Simulator",
+   "studio": "Morrowglass Games",
+   "url": "https://store.steampowered.com/app/4362790/",
+   "art": "fit-happens-a-clothing-shop-simulator.jpg",
+   "wall": true
+  },
+  {
+   "id": "fogbound",
+   "title": "FOGBOUND",
+   "studio": "Ibrahim Hisham",
+   "url": "https://store.steampowered.com/app/4140990/",
+   "art": "fogbound.jpg",
+   "wall": true
+  },
+  {
+   "id": "geodyssey",
+   "title": "Geodyssey",
+   "studio": "Nilpotent",
+   "url": "https://store.steampowered.com/app/3878850/",
+   "art": "geodyssey.jpg",
+   "wall": true
+  },
+  {
+   "id": "gnomeboozled",
+   "title": "GnomeBoozled",
+   "studio": "PyroPhysics",
+   "url": "https://store.steampowered.com/app/4794780/",
+   "art": "gnomeboozled.jpg",
+   "wall": true
+  },
+  {
+   "id": "gunstoppable",
+   "title": "Gunstoppable",
+   "studio": "CAGE Studios",
+   "url": "https://store.steampowered.com/app/3724710/",
+   "art": "gunstoppable.jpg",
+   "wall": true
+  },
+  {
+   "id": "hearse-hero",
+   "title": "Hearse Hero",
+   "studio": "Dr. Hippie (PhD)",
+   "url": "https://store.steampowered.com/app/4159710/",
+   "art": "hearse-hero.jpg",
+   "wall": true
+  },
+  {
+   "id": "invisible-ascent",
+   "title": "Invisible Ascent",
+   "studio": "Farrukh Sajjad",
+   "url": "https://store.steampowered.com/app/3513850/",
+   "art": "invisible-ascent.jpg",
+   "wall": true
+  },
+  {
+   "id": "liminalcore",
+   "title": "Liminalcore",
+   "studio": "Shadow Owl Studios, Ashen Studios",
+   "url": "https://store.steampowered.com/app/3107900/",
+   "art": "liminalcore.jpg",
+   "wall": true
+  },
+  {
+   "id": "literalchemy",
+   "title": "Literalchemy",
+   "studio": "Pixel Poxet",
+   "url": "https://store.steampowered.com/app/4254940/",
+   "art": "literalchemy.jpg",
+   "wall": true
+  },
+  {
+   "id": "lost-in-dungeon",
+   "title": "Lost In Dungeon",
+   "studio": "BT Studios",
+   "url": "https://store.steampowered.com/app/1159590/",
+   "art": "lost-in-dungeon.jpg",
+   "wall": true
+  },
+  {
+   "id": "lost-twins-2",
+   "title": "Lost Twins 2",
+   "studio": "Playdew",
+   "url": "https://store.steampowered.com/app/1752540/",
+   "art": "lost-twins-2.jpg",
+   "wall": true
+  },
+  {
+   "id": "medieval-decklords",
+   "title": "Medieval Decklords",
+   "studio": "Oba Games",
+   "url": "https://store.steampowered.com/app/4274210/",
+   "art": "medieval-decklords.jpg",
+   "wall": true
+  },
+  {
+   "id": "mindscorn",
+   "title": "Mindscorn",
+   "studio": "Mystic Craftz",
+   "url": "https://store.steampowered.com/app/3944010/",
+   "art": "mindscorn.jpg",
+   "wall": true
+  },
+  {
+   "id": "mirror-mirror",
+   "title": "MIRROR MIRROR",
+   "studio": "ZeroZeroThirteen",
+   "url": "https://store.steampowered.com/app/3541480/",
+   "art": "mirror-mirror.jpg",
+   "wall": true
+  },
+  {
+   "id": "nightmarena",
+   "title": "Nightmarena",
+   "studio": "Colo Coko",
+   "url": "https://store.steampowered.com/app/3666030/",
+   "art": "nightmarena.jpg",
+   "wall": true
+  },
+  {
+   "id": "penance",
+   "title": "PENANCE",
+   "studio": "FuristicStudio",
+   "url": "https://store.steampowered.com/app/3969640/",
+   "art": "penance.jpg",
+   "wall": true
+  },
+  {
+   "id": "pointblank",
+   "title": "Pointblank",
+   "studio": "Ibrahim Hisham",
+   "url": "https://store.steampowered.com/app/1221330/",
+   "art": "pointblank.jpg",
+   "wall": true
+  },
+  {
+   "id": "prison-escape-io",
+   "title": "Prison Escape io",
+   "studio": "NISHAD GAMES",
+   "url": "https://store.steampowered.com/app/3583470/",
+   "art": "prison-escape-io.jpg",
+   "wall": true
+  },
+  {
+   "id": "project-v-origins",
+   "title": "Project V: Origins",
+   "studio": "Phantom Cave Studio",
+   "url": "https://store.steampowered.com/app/2957390/",
+   "art": "project-v-origins.jpg",
+   "wall": true
+  },
+  {
+   "id": "refraction",
+   "title": "REFRACTION",
+   "studio": "Parabola Games",
+   "url": "https://store.steampowered.com/app/3746240/",
+   "art": "refraction.jpg",
+   "wall": true
+  },
+  {
+   "id": "relicbound",
+   "title": "Relicbound",
+   "studio": "BT Studios",
+   "url": "https://store.steampowered.com/app/3334990/",
+   "art": "relicbound.jpg",
+   "wall": true
+  },
+  {
+   "id": "rhythm-brawl",
+   "title": "Rhythm Brawl",
+   "studio": "TheMa dArtist, Eren Ozdemir, Spad3s, Meister D Mysterium Mysterium, dArtist Games",
+   "url": "https://store.steampowered.com/app/1729900/",
+   "art": "rhythm-brawl.jpg",
+   "wall": true
+  },
+  {
+   "id": "scope-out",
+   "title": "Scope Out",
+   "studio": "BT Studios",
+   "url": "https://store.steampowered.com/app/3982920/",
+   "art": "scope-out.jpg",
+   "wall": true
+  },
+  {
+   "id": "sherwood-extreme",
+   "title": "Sherwood Extreme",
+   "studio": "CAGE Studios",
+   "url": "https://store.steampowered.com/app/1340180/",
+   "art": "sherwood-extreme.jpg",
+   "wall": true
+  },
+  {
+   "id": "symphorix",
+   "title": "Symphorix",
+   "studio": "OnTriggerJoy",
+   "url": "https://store.steampowered.com/app/3363570/",
+   "art": "symphorix.jpg",
+   "wall": true
+  },
+  {
+   "id": "synth-laser",
+   "title": "Synth Laser",
+   "studio": "Sarah Noor",
+   "url": "https://store.steampowered.com/app/3966300/",
+   "art": "synth-laser.jpg",
+   "wall": true
+  },
+  {
+   "id": "table-9",
+   "title": "Table 9",
+   "studio": "BwBro",
+   "url": "https://store.steampowered.com/app/4500150/",
+   "art": "table-9.jpg",
+   "wall": true
+  },
+  {
+   "id": "the-binding-hour",
+   "title": "The Binding Hour",
+   "studio": "Crimson Vale Studio",
+   "url": "https://store.steampowered.com/app/3680230/",
+   "art": "the-binding-hour.jpg",
+   "wall": true
+  },
+  {
+   "id": "the-curse-of-zigoris",
+   "title": "The Curse of Zigoris",
+   "studio": "BT Studios",
+   "url": "https://store.steampowered.com/app/1249290/",
+   "art": "the-curse-of-zigoris.jpg",
+   "wall": true
+  },
+  {
+   "id": "the-void-project",
+   "title": "The Void Project",
+   "studio": "Silver Demon Studios",
+   "url": "https://store.steampowered.com/app/2681270/",
+   "art": "the-void-project.jpg",
+   "wall": true
+  },
+  {
+   "id": "wobble-wars",
+   "title": "Wobble Wars",
+   "studio": "Hito Studios",
+   "url": "https://store.steampowered.com/app/3682170/",
+   "art": "wobble-wars.jpg",
+   "wall": true
+  },
+  {
+   "id": "bitslaps",
+   "title": "BitSlaps",
+   "studio": "Mulhiq LLC",
+   "url": "https://store.steampowered.com/app/3303200/",
+   "art": "bitslaps.jpg",
+   "wall": true
+  },
+  {
+   "id": "urban-ascend",
+   "title": "Urban Ascend",
+   "studio": "Morrowglass Games",
+   "url": "https://store.steampowered.com/app/4205730/",
+   "art": "urban-ascend.jpg",
+   "wall": true
+  },
+  {
+   "id": "please-dont-shoot-the-humans",
+   "title": "Please Don't Shoot the Humans",
+   "studio": "Morrowglass Games",
+   "url": "https://store.steampowered.com/app/4246220/",
+   "art": "please-dont-shoot-the-humans.jpg",
+   "wall": true
+  },
+  {
+   "id": "bitter-harvest",
+   "title": "Bitter Harvest",
+   "studio": "Morrowglass Games",
+   "url": "https://store.steampowered.com/app/3840950/",
+   "art": "bitter-harvest.jpg",
+   "wall": true
+  },
+  {
+   "id": "the-last-hope-exodus",
+   "title": "The Last Hope: Exodus",
+   "studio": "Shaheer Saleem",
+   "url": "https://store.steampowered.com/app/4065490/",
+   "art": "the-last-hope-exodus.jpg",
+   "wall": true
+  },
+  {
+   "id": "the-last-elf",
+   "title": "The Last Elf",
+   "studio": "Conteza LLC",
+   "url": "https://store.steampowered.com/app/4659370/",
+   "art": "the-last-elf.jpg",
+   "wall": true
+  },
+  {
+   "id": "click-and-cast",
+   "title": "Click and Cast",
+   "studio": "Xeurik",
+   "url": "https://store.steampowered.com/app/4827230/",
+   "art": "click-and-cast.jpg",
+   "wall": true
+  },
+  {
+   "id": "galaxy-cadet",
+   "title": "Galaxy Cadet",
+   "studio": "Morrowglass Games",
+   "url": "https://store.steampowered.com/app/4594650/",
+   "art": "galaxy-cadet.jpg",
+   "wall": true
+  },
+  {
+   "id": "rage-trip",
+   "title": "Rage Trip",
+   "studio": "Muhammad Haris",
+   "url": "https://store.steampowered.com/app/5503500/",
+   "art": "rage-trip.jpg",
+   "wall": true
+  },
+  {
+   "id": "phonophobia",
+   "title": "Phonophobia",
+   "studio": "Moon In The Halves",
+   "url": "https://store.steampowered.com/app/4972930/",
+   "art": "phonophobia.jpg",
+   "wall": true
+  },
+  {
+   "id": "ballionaire",
+   "title": "Ballionaire",
+   "studio": "newobject",
+   "url": "https://store.steampowered.com/app/2667120/",
+   "art": "ballionaire.jpg",
+   "wall": false
+  },
+  {
+   "id": "bottle-of-sickness",
+   "title": "Bottle of Sickness",
+   "studio": "",
+   "url": "https://hanoianalog.itch.io/bottle-of-sickness",
+   "art": "bottle-of-sickness.jpg",
+   "wall": false
+  },
+  {
+   "id": "castlevania-belmonts-curse",
+   "title": "Castlevania: Belmont's Curse",
+   "studio": "KONAMI, Evil Empire",
+   "url": "https://store.steampowered.com/app/4231820/",
+   "art": "castlevania-belmonts-curse.jpg",
+   "wall": false
+  },
+  {
+   "id": "deepfried-in-deepspace",
+   "title": "Deepfried in Deepspace",
+   "studio": "Medium Well Games",
+   "url": "https://store.steampowered.com/app/3845300/",
+   "art": "deepfried-in-deepspace.jpg",
+   "wall": false
+  },
+  {
+   "id": "detektiv",
+   "title": "Detektiv",
+   "studio": "",
+   "url": "https://danka-dobric.itch.io/detektiv",
+   "art": "detektiv.jpg",
+   "wall": false
+  },
+  {
+   "id": "dice-legends",
+   "title": "Dice Legends",
+   "studio": "Big Bite Games, Ad Luna",
+   "url": "https://store.steampowered.com/app/3112170/",
+   "art": "dice-legends.jpg",
+   "wall": false
+  },
+  {
+   "id": "dont-pick-up",
+   "title": "Don't Pick Up",
+   "studio": "Quarter Games",
+   "url": "https://store.steampowered.com/app/4878690/",
+   "art": "dont-pick-up.jpg",
+   "wall": false
+  },
+  {
+   "id": "find-the-needle",
+   "title": "Find The Needle",
+   "studio": "Needless Games",
+   "url": "https://store.steampowered.com/app/5160800/",
+   "art": "find-the-needle.jpg",
+   "wall": false
+  },
+  {
+   "id": "from-glory-to-goo",
+   "title": "From Glory To Goo",
+   "studio": "Stratagem Blue",
+   "url": "https://store.steampowered.com/app/2607060/",
+   "art": "from-glory-to-goo.jpg",
+   "wall": false
+  },
+  {
+   "id": "guns-n-goblins",
+   "title": "Guns 'n Goblins",
+   "studio": "Lance, Argl",
+   "url": "https://store.steampowered.com/app/881940/",
+   "art": "guns-n-goblins.jpg",
+   "wall": false
+  },
+  {
+   "id": "handshakes",
+   "title": "Handshakes",
+   "studio": "Pet Pumpkin, Damaskino, Trumpetguy",
+   "url": "https://store.steampowered.com/app/2171690/",
+   "art": "handshakes.jpg",
+   "wall": false
+  },
+  {
+   "id": "he-is-coming",
+   "title": "He is Coming",
+   "studio": "Chronocle",
+   "url": "https://store.steampowered.com/app/2824490/",
+   "art": "he-is-coming.jpg",
+   "wall": false
+  },
+  {
+   "id": "john-gleep",
+   "title": "JOHN GLEEP",
+   "studio": "monthbug",
+   "url": "https://store.steampowered.com/app/4739500/",
+   "art": "john-gleep.jpg",
+   "wall": false
+  },
+  {
+   "id": "medium-rare",
+   "title": "Medium Rare",
+   "studio": "Payne Robinson, Peter Tinaglia, Giovanni Fim",
+   "url": "https://store.steampowered.com/app/4909780/",
+   "art": "medium-rare.jpg",
+   "wall": false
+  },
+  {
+   "id": "playrooms",
+   "title": "Playrooms",
+   "studio": "Two Pixels UG",
+   "url": "https://store.steampowered.com/app/5037510/",
+   "art": "playrooms.jpg",
+   "wall": false
+  },
+  {
+   "id": "psychopomp",
+   "title": "Psychopomp",
+   "studio": "Fading Club",
+   "url": "https://store.steampowered.com/app/2771670/",
+   "art": "psychopomp.jpg",
+   "wall": false
+  },
+  {
+   "id": "steam-next-fest",
+   "title": "Steam Next Fest",
+   "studio": "",
+   "url": "https://store.steampowered.com/sale/nextfest",
+   "art": "steam-next-fest.jpg",
+   "wall": false
+  },
+  {
+   "id": "stillness",
+   "title": "Stillness",
+   "studio": "",
+   "url": "https://apish-box-games.itch.io/stillness",
+   "art": "stillness.jpg",
+   "wall": false
+  },
+  {
+   "id": "tiny-bookshop",
+   "title": "Tiny Bookshop",
+   "studio": "neoludic games",
+   "url": "https://store.steampowered.com/app/2133760/",
+   "art": "tiny-bookshop.jpg",
+   "wall": false
+  },
+  {
+   "id": "tormented-souls-2",
+   "title": "Tormented Souls 2",
+   "studio": "Dual Effect",
+   "url": "https://store.steampowered.com/app/2464280/",
+   "art": "tormented-souls-2.jpg",
+   "wall": false
+  },
+  {
+   "id": "upload-labs",
+   "title": "Upload Labs",
+   "studio": "EnigmaDev Studios",
+   "url": "https://store.steampowered.com/app/3606890/",
+   "art": "upload-labs.jpg",
+   "wall": false
+  },
+  {
+   "id": "winterwrath",
+   "title": "Winterwrath",
+   "studio": "",
+   "url": "https://dctrelectro.itch.io/winterwrath",
+   "art": "winterwrath.jpg",
+   "wall": false
+  },
+  {
+   "id": "404-dino-not-found",
+   "title": "404: Dino Not Found",
+   "studio": "Ricocheted Ball",
+   "url": "https://ricocheted-ball.itch.io/404-dino-not-found",
+   "art": "404-dino-not-found.jpg",
+   "wall": true
+  },
+  {
+   "id": "dino-puzzle",
+   "title": "Dino Puzzle",
+   "studio": "Thundermob Games",
+   "url": "https://thundermobgames.itch.io/dino-puzzle",
+   "art": "dino-puzzle.jpg",
+   "wall": true
+  },
+  {
+   "id": "jumbosaur",
+   "title": "Jumbosaur",
+   "studio": "Adeel Tariq",
+   "url": "https://adeeltariq.itch.io/jumbosaur",
+   "art": "jumbosaur.jpg",
+   "wall": true
+  },
+  {
+   "id": "hunt-night",
+   "title": "Hunt Night",
+   "studio": "Nyx",
+   "url": "https://nyx0131.itch.io/hunt-night",
+   "art": "hunt-night.jpg",
+   "wall": true
+  },
+  {
+   "id": "the-super-normal-dinosaur-game",
+   "title": "The Super Normal Dinosaur Game",
+   "studio": "Notzavier888",
+   "url": "https://notzavier888.itch.io/the-super-normal-dinosaur-game",
+   "art": "the-super-normal-dinosaur-game.jpg",
+   "wall": true
+  },
+  {
+   "id": "dinosoar",
+   "title": "dinoSOAR",
+   "studio": "Amin Zafar",
+   "url": "https://thedementiaguy.itch.io/dinosoar",
+   "art": "dinosoar.jpg",
+   "wall": true
+  },
+  {
+   "id": "dino-food-delivery",
+   "title": "Dino Food Delivery",
+   "studio": "gamedev.pk",
+   "url": "https://gamedevpk.itch.io/dino-food-delivery-updated",
+   "art": "dino-food-delivery.jpg",
+   "wall": true
+  },
+  {
+   "id": "dinosaur-defense",
+   "title": "Dinosaur Defense",
+   "studio": "Alan Dev",
+   "url": "https://alandev15.itch.io/dinosaur-defense",
+   "art": "dinosaur-defense.jpg",
+   "wall": true
+  },
+  {
+   "id": "texrex",
+   "title": "TexRex",
+   "studio": "umvr",
+   "url": "https://umvr.itch.io/texrex",
+   "art": "texrex.jpg",
+   "wall": true
+  },
+  {
+   "id": "dinorival",
+   "title": "Dinorival",
+   "studio": "Abu Huraira",
+   "url": "https://abuhuraira.itch.io/dinorival",
+   "art": "dinorival.jpg",
+   "wall": true
+  },
+  {
+   "id": "dinosaur-puzzle",
+   "title": "Dinosaur Puzzle",
+   "studio": "Grillkartoffel Games",
+   "url": "https://grillkartoffel.itch.io/dinosaur-puzzle",
+   "art": "dinosaur-puzzle.jpg",
+   "wall": true
+  },
+  {
+   "id": "rage-goal",
+   "title": "Rage Goal",
+   "studio": "Moon In The Halves",
+   "url": "https://moon-in-the-halves.itch.io/rage-goal",
+   "art": "rage-goal.jpg",
+   "wall": true
+  },
+  {
+   "id": "eid-mela",
+   "title": "Eid Mela",
+   "studio": "Adeel Tariq",
+   "url": "https://adeeltariq.itch.io/eid-mela",
+   "art": "eid-mela.jpg",
+   "wall": true
+  },
+  {
+   "id": "jadui-kitab",
+   "title": "جادوئی کتاب",
+   "studio": "MC TUTI OFICIAL",
+   "url": "https://mctutioficial.itch.io/livro-mgico",
+   "art": "jadui-kitab.jpg",
+   "wall": false
+  }
+ ],
+ "slides": [
+  {
+   "part": null,
+   "on": true,
+   "text": {
+    "year": "2026",
+    "title": "The year in Pakistani game dev",
+    "line": "What the PakGameDev community pulled off, and what developers across Pakistan made."
+   },
+   "games": [],
+   "items": [],
+   "bg": null,
+   "id": "cover",
+   "type": "cover"
+  },
+  {
+   "part": "org",
+   "on": true,
+   "text": {
+    "title": "We ran the first ever Pakistani Steam event",
+    "number": "1.28M",
+    "label": "impressions",
+    "body": "Games from Pakistan put 53 games on one Steam sale page in August, together with Gamepulse. It reached the Steam front page in Pakistan on Independence Day.",
+    "more": "Open the sale page"
+   },
+   "games": [
+    "abyss-occult",
+    "alien-market-simulator",
+    "ashfield-hollow",
+    "barely-a-driver",
+    "bloodsmith",
+    "bolt-action",
+    "chess-run",
+    "corebreaker-desktop-swarm",
+    "dead-no-head",
+    "deadly-traps",
+    "dealmaster",
+    "deceased",
+    "driving-test-simulator",
+    "duoshift",
+    "evil-officer",
+    "fallen",
+    "fit-happens-a-clothing-shop-simulator",
+    "fogbound",
+    "from-devils-womb",
+    "geodyssey",
+    "gnomeboozled",
+    "gunstoppable",
+    "hearse-hero",
+    "hemobloom",
+    "invisible-ascent",
+    "liminalcore",
+    "literalchemy",
+    "lost-in-dungeon",
+    "lost-twins-2",
+    "medieval-decklords",
+    "mindscorn",
+    "mirror-mirror",
+    "nightmarena",
+    "penance",
+    "pestilence",
+    "pointblank",
+    "prison-escape-io",
+    "project-v-origins",
+    "red-glare",
+    "refraction",
+    "relicbound",
+    "rhythm-brawl",
+    "safa",
+    "scope-out",
+    "sherwood-extreme",
+    "symphorix",
+    "synth-laser",
+    "table-9",
+    "the-binding-hour",
+    "the-curse-of-zigoris",
+    "the-void-project",
+    "threads-of-new-york-9-11",
+    "wobble-wars"
+   ],
+   "items": [],
+   "bg": null,
+   "id": "steam-event",
+   "type": "number",
+   "link": "https://store.steampowered.com/sale/pakistan2026"
+  },
+  {
+   "part": "org",
+   "on": true,
+   "text": {
+    "title": "We launched the Pakistan Game Awards",
+    "body": "Six jurors, 24 nominated games and 225 public ballots, ending in a hosted ceremony on 24 December.",
+    "more": "See all nominees"
+   },
+   "games": [],
+   "items": [
+    {
+     "game": "bladefall",
+     "label": "Outstanding Visuals",
+     "note": ""
+    },
+    {
+     "game": "from-devils-womb",
+     "label": "Outstanding Story",
+     "note": ""
+    },
+    {
+     "game": "retro-dodge-rumble",
+     "label": "Outstanding Audio",
+     "note": ""
+    },
+    {
+     "game": "hemobloom",
+     "label": "Outstanding Original Music",
+     "note": ""
+    },
+    {
+     "game": "her-revenge",
+     "label": "Outstanding Gameplay",
+     "note": ""
+    },
+    {
+     "game": "from-devils-womb",
+     "label": "Outstanding Technical Excellence",
+     "note": ""
+    },
+    {
+     "game": "retro-dodge-rumble",
+     "label": "Best Prototype",
+     "note": ""
+    },
+    {
+     "game": "her-revenge",
+     "label": "Most Ambitious Game",
+     "note": ""
+    },
+    {
+     "game": "abyss-occult",
+     "label": "Most Anticipated Game",
+     "note": ""
+    },
+    {
+     "game": "dear-mushtaq",
+     "label": "Cultural Spotlight",
+     "note": ""
+    }
+   ],
+   "bg": null,
+   "id": "awards",
+   "type": "winners",
+   "emblem": "awards-logo.png",
+   "link": "https://pakgamedev.com/awards/"
+  },
+  {
+   "part": "org",
+   "on": true,
+   "text": {
+    "title": "r/PakGameDev roughly quadrupled",
+    "to": "3700",
+    "label": "members",
+    "from": "900",
+    "per": "100",
+    "legend": "Up from {from} at the start of the year.",
+    "body": "88,500 views over the year.",
+    "more": "Visit the subreddit"
+   },
+   "games": [],
+   "items": [],
+   "bg": null,
+   "id": "subreddit",
+   "type": "growth",
+   "link": "https://www.reddit.com/r/PakGameDev/"
+  },
+  {
+   "part": "org",
+   "on": true,
+   "text": {
+    "when": "August, dinosaurs",
+    "title": "Our biggest Pakistan Game Jam yet",
+    "stats": "68 sign-ups\n12 games\n276 ratings",
+    "body": "The previous best was 5 games.",
+    "more": "See all 12 games"
+   },
+   "games": [],
+   "items": [
+    {
+     "game": "404-dino-not-found",
+     "label": "Winner",
+     "note": ""
+    },
+    {
+     "game": "dino-puzzle",
+     "label": "Second",
+     "note": ""
+    },
+    {
+     "game": "jumbosaur",
+     "label": "Third",
+     "note": ""
+    }
+   ],
+   "bg": null,
+   "id": "jam-august",
+   "type": "jam",
+   "link": "https://itch.io/jam/pakistan-game-jam/results"
+  },
+  {
+   "part": "org",
+   "on": true,
+   "text": {
+    "when": "March, rage",
+    "title": "Pakistan Game Jam",
+    "stats": "",
+    "body": "Everything had to be made out of boxes.",
+    "more": "See the results"
+   },
+   "games": [],
+   "items": [
+    {
+     "game": "rage-goal",
+     "label": "Winner",
+     "note": ""
+    }
+   ],
+   "bg": null,
+   "id": "jam-march",
+   "type": "jam",
+   "link": "https://itch.io/jam/pakistan-game-jam-4/results"
+  },
+  {
+   "part": "org",
+   "on": true,
+   "text": {
+    "when": "May and June, holiday jam",
+    "title": "چھٹیاں ہیں تو گیم جیم",
+    "stats": "",
+    "body": "Celebration, desi horror, or hot and cold.",
+    "more": "See the results"
+   },
+   "games": [],
+   "items": [
+    {
+     "game": "eid-mela",
+     "label": "Winner",
+     "note": ""
+    }
+   ],
+   "bg": null,
+   "id": "jam-june",
+   "type": "jam",
+   "link": "https://itch.io/jam/epic-indie-dev/results"
+  },
+  {
+   "part": "org",
+   "on": true,
+   "text": {
+    "when": "November, holiday jam",
+    "title": "چھٹیاں ہیں تو گیم جیم",
+    "stats": "",
+    "body": "Wizards, horrors, or childhood games.",
+    "more": "See the results"
+   },
+   "games": [],
+   "items": [
+    {
+     "game": "jadui-kitab",
+     "label": "Winner",
+     "note": ""
+    }
+   ],
+   "bg": null,
+   "id": "jam-november",
+   "type": "jam",
+   "link": "https://itch.io/jam/chutti/results"
+  },
+  {
+   "part": "org",
+   "on": true,
+   "text": {
+    "title": "We started a weekly Game Dev Club",
+    "number": "22",
+    "label": "weeks",
+    "body": "Each week, members played something new and talked about how it was made.",
+    "more": "Join the club"
+   },
+   "games": [
+    "ballionaire",
+    "bottle-of-sickness",
+    "castlevania-belmonts-curse",
+    "deepfried-in-deepspace",
+    "detektiv",
+    "dice-legends",
+    "dont-pick-up",
+    "find-the-needle",
+    "from-glory-to-goo",
+    "guns-n-goblins",
+    "handshakes",
+    "he-is-coming",
+    "john-gleep",
+    "medium-rare",
+    "playrooms",
+    "psychopomp",
+    "steam-next-fest",
+    "stillness",
+    "tiny-bookshop",
+    "tormented-souls-2",
+    "upload-labs",
+    "winterwrath"
+   ],
+   "items": [],
+   "bg": null,
+   "id": "game-dev-club",
+   "type": "number",
+   "link": "https://pakgamedev.com/club"
+  },
+  {
+   "part": "org",
+   "on": true,
+   "text": {
+    "title": "We started community playtests in September",
+    "to": "18",
+    "label": "playtesters signed up",
+    "from": "0",
+    "per": "1",
+    "legend": "",
+    "body": "Members played 7 games live on Discord.",
+    "more": "Open the playtests page"
+   },
+   "games": [],
+   "items": [],
+   "bg": null,
+   "id": "playtests",
+   "type": "growth",
+   "link": "https://pakgamedev.com/playtests/",
+   "mark": "pad"
+  },
+  {
+   "part": "community",
+   "on": true,
+   "text": {
+    "title": "Did You See That?",
+    "number": "100,000",
+    "label": "wishlists on Steam",
+    "body": "Ashen Studios and IURAS Studios, a team of three, passed the mark at their December launch."
+   },
+   "games": [],
+   "items": [
+    {
+     "game": "did-you-see-that",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "bg": null,
+   "id": "did-you-see-that",
+   "type": "spotlight",
+   "hero": "did-you-see-that-hero.jpg"
+  },
+  {
+   "part": "community",
+   "on": true,
+   "text": {
+    "title": "Nearly three times as many releases as 2025",
+    "number": "33",
+    "label": "games released on Steam",
+    "body": "Up from 12 the year before.",
+    "more": "See them on our curator"
+   },
+   "games": [
+    "the-last-delivery-man-on-earth",
+    "nightmarena",
+    "bitslaps",
+    "urban-ascend",
+    "please-dont-shoot-the-humans",
+    "synth-laser",
+    "bitter-harvest",
+    "alien-market-simulator",
+    "table-9",
+    "bladefall",
+    "the-last-hope-exodus",
+    "the-last-elf",
+    "invisible-ascent",
+    "click-and-cast",
+    "this-game-is-simple",
+    "hollowforge",
+    "corebreaker-desktop-swarm",
+    "fit-happens-a-clothing-shop-simulator",
+    "from-devils-womb",
+    "galaxy-cadet",
+    "gunstoppable",
+    "hearse-hero",
+    "medieval-decklords",
+    "driving-test-simulator",
+    "too-many-balls",
+    "prison-escape-io",
+    "pestilence",
+    "her-revenge",
+    "hemobloom",
+    "red-glare",
+    "dealmaster",
+    "did-you-see-that",
+    "rage-trip"
+   ],
+   "items": [],
+   "bg": null,
+   "id": "steam-releases",
+   "type": "number",
+   "link": "https://store.steampowered.com/curator/45168409-Pakistani-Games/"
+  },
+  {
+   "part": "community",
+   "on": true,
+   "text": {
+    "title": "Players loved them",
+    "body": ""
+   },
+   "games": [],
+   "items": [
+    {
+     "game": "this-game-is-simple",
+     "label": "97% positive reviews",
+     "note": ""
+    },
+    {
+     "game": "alien-market-simulator",
+     "label": "Very Positive from 128 reviews",
+     "note": ""
+    }
+   ],
+   "bg": null,
+   "id": "loved-by-players",
+   "type": "games"
+  },
+  {
+   "part": "community",
+   "on": true,
+   "text": {
+    "title": "International publishers are backing Pakistani studios",
+    "body": ""
+   },
+   "games": [],
+   "items": [
+    {
+     "game": "bolt-action",
+     "label": "Published by Slitherine",
+     "note": ""
+    },
+    {
+     "game": "ramen-haven",
+     "label": "Published by PlayWay",
+     "note": ""
+    }
+   ],
+   "bg": null,
+   "id": "publishers",
+   "type": "games"
+  },
+  {
+   "part": "community",
+   "on": true,
+   "text": {
+    "title": "Jam makers went further",
+    "body": ""
+   },
+   "games": [],
+   "items": [
+    {
+     "game": "one-face-at-a-time",
+     "label": "From Global Game Jam to awards nominee",
+     "note": ""
+    },
+    {
+     "game": "phonophobia",
+     "label": "From March jam winner to a Steam page",
+     "note": ""
+    }
+   ],
+   "bg": null,
+   "id": "jam-games",
+   "type": "games"
+  },
+  {
+   "part": null,
+   "on": true,
+   "text": {
+    "year": "2026",
+    "title": "The year in numbers",
+    "rows": "1.28M | impressions for the first Pakistani Steam event\n100,000 | wishlists for Did You See That?\n33 | games released on Steam\n3,700 | members on r/PakGameDev\n225 | ballots in the first Pakistan Game Awards\n12 | games from our biggest jam"
+   },
+   "games": [],
+   "items": [],
+   "bg": null,
+   "id": "summary",
+   "type": "summary"
+  },
+  {
+   "part": null,
+   "on": true,
+   "text": {
+    "title": "What will you make in 2027?",
+    "body": "Join us for game jams, playtests and the weekly Game Dev Club."
+   },
+   "games": [],
+   "items": [],
+   "bg": null,
+   "id": "closing",
+   "type": "closing",
+   "link": "https://pakgamedev.com/"
+  }
+ ],
+ "style": {
+  "locks": {},
+  "yearArt": true,
+  "theme": "pakgamedev",
+  "palette": [
+   "#0f172a",
+   "#22c55e",
+   "#84cc16",
+   "#facc15"
+  ],
+  "fonts": "rajdhani",
+  "bg": "site",
+  "seed": 2,
+  "scale": 1,
+  "density": 0.6,
+  "grain": 0,
+  "scan": 0.4,
+  "tilt": -14,
+  "overlap": 0.12,
+  "blur": 0,
+  "gradient": 0.75
+ }
+}
