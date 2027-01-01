@@ -1,6 +1,7 @@
 // Sharing, and tiles that appear as they scroll into view. The page works without this file.
 
 import { makeZip } from './zip.js';
+import { makePdf } from './pdf.js';
 
 const $ = (q, e = document) => e.querySelector(q), $$ = (q, e = document) => [...e.querySelectorAll(q)];
 const year = document.body.dataset.year, title = document.body.dataset.title;
@@ -24,7 +25,7 @@ fetch('../years.json').then((r) => r.json()).then((years) => {
 /* ---- sharing ---- */
 
 const box = $('#sharing'), checks = $$('.pick input', box), all = checks.map((c) => c.value);
-const save = $('.save', box), send = $('.send', box), copy = $('.copy', box), status = $('.status', box);
+const save = $('.save', box), send = $('.send', box), copy = $('.copy', box), pdf = $('.pdf', box), status = $('.status', box);
 const MAX_SEND = 10; // Browsers refuse to hand more files than this to another app.
 let size = 'feed', busy = false;
 
@@ -43,6 +44,8 @@ function picture(id) {
   }
   return loaded.get(url);
 }
+const bytes = async (id) => new Uint8Array(await (await picture(id)).arrayBuffer());
+const bundle = () => `pakgamedev-${year}-recap${size === 'tall' ? '-stories' : ''}`;
 const files = (ids) => Promise.all(ids.map(async (id) => new File([await picture(id)], name(id), { type: 'image/jpeg' })));
 
 const touch = matchMedia('(pointer: coarse)').matches;
@@ -75,6 +78,8 @@ function draw() {
   save.classList.toggle('quiet', canSend);
   label(save, `Download${count}`);
   save.disabled = busy || !n;
+  pdf.hidden = n === 1; // A carousel needs more than one slide.
+  pdf.disabled = busy || !n;
   copy.hidden = !(canCopy && n === 1);
   copy.disabled = busy;
   $('.what', box).textContent = one ? 'Or post a link to this slide:' : 'Or post a link to the recap:';
@@ -121,9 +126,13 @@ function download(blob, as) {
 save.addEventListener('click', () => work('Getting the images…', async () => {
   const ids = picked();
   if (ids.length === 1) { download(await picture(ids[0]), name(ids[0])); return 'Image downloaded.'; }
-  const list = await Promise.all(ids.map(async (id) => ({ name: name(id), bytes: new Uint8Array(await (await picture(id)).arrayBuffer()) })));
-  download(makeZip(list), `pakgamedev-${year}-recap${size === 'tall' ? '-stories' : ''}.zip`);
+  const list = await Promise.all(ids.map(async (id) => ({ name: name(id), bytes: await bytes(id) })));
+  download(makeZip(list), `${bundle()}.zip`);
   return `${pictures(ids.length)} downloaded in one ZIP file.`;
+}));
+pdf.addEventListener('click', () => work('Making the PDF…', async () => {
+  download(makePdf(await Promise.all(picked().map(bytes)), title), `${bundle()}.pdf`);
+  return 'PDF downloaded. Add it to a LinkedIn post as a document and it becomes a carousel.';
 }));
 send.addEventListener('click', () => work('Getting the images…', async () => {
   const list = await files(picked());
