@@ -9,7 +9,7 @@ Everything you change is saved to years/<year>/recap.json as you type. Publish i
 editor writes the finished page to docs/<year>/. Nothing goes online until you push.
 Needs Python 3.9 or newer and nothing else.
 """
-import argparse, html, json, mimetypes, os, re, shutil, sys, threading, unicodedata, urllib.parse, urllib.request, webbrowser
+import argparse, hashlib, html, json, mimetypes, os, re, shutil, sys, threading, unicodedata, urllib.parse, urllib.request, webbrowser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -43,6 +43,16 @@ def year_dir(year):
 
 def list_years():
     return sorted((int(p.parent.name) for p in YEARS.glob('20[0-9][0-9]/recap.json')), reverse=True)
+
+
+def stamp(folder):
+    """Put a version in the addresses of styles and scripts, so nobody gets an old copy from a cache."""
+    files = [folder / n for n in ('css/fonts.css', 'page.css', 'recap.js', 'zip.js', 'pdf.js')]
+    version = hashlib.sha256(b''.join(f.read_bytes() for f in files)).hexdigest()[:10]
+    for name in ('index.html', 'recap.js'):
+        text = (folder / name).read_text('utf-8')
+        text = re.sub(r"""((?:href|src)="|from '\./)((?:css/)?[a-z]+\.(?:css|js))(["'])""", rf'\1\2?v={version}\3', text)
+        (folder / name).write_text(text, 'utf-8')
 
 
 def published_years():
@@ -151,6 +161,7 @@ def finish_publish(year):
         shutil.copy2(file, stage / file.name)
     (stage / 'css').mkdir()
     shutil.copy2(EDITOR / 'css/fonts.css', stage / 'css/fonts.css')
+    stamp(stage)
     # Only the pictures the page really uses.
     used = set(re.findall(r'art/([A-Za-z0-9._-]+)', (stage / 'index.html').read_text('utf-8')))
     (stage / 'art').mkdir()

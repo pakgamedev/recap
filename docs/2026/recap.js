@@ -1,7 +1,7 @@
 // Sharing, and tiles that appear as they scroll into view. The page works without this file.
 
-import { makeZip } from './zip.js';
-import { makePdf } from './pdf.js';
+import { makeZip } from './zip.js?v=3679cd2fe2';
+import { makePdf } from './pdf.js?v=3679cd2fe2';
 
 const $ = (q, e = document) => e.querySelector(q), $$ = (q, e = document) => [...e.querySelectorAll(q)];
 const year = document.body.dataset.year, title = document.body.dataset.title;
